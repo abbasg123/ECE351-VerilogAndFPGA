@@ -1,5 +1,6 @@
 # ECE351-VerilogAndFPGA
 Fall 2026 ECE 351 Projects:
+
 Sudoku Solver,
 
 GCD FSMD,
